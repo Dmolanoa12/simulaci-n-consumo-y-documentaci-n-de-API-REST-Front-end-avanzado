@@ -1,0 +1,26 @@
+{
+  "clientes": [
+    {
+      "nombres": "Sandra Milena ",
+      "apellidos": "Velandia Rey ",
+      "identificacion": "52309053",
+      "telefono": "3102666824",
+      "id": "6"
+    },
+    {
+      "nombres": "edgar humberto ",
+      "apellidos": "Baptista Espinel ",
+      "identificacion": "79426684",
+      "telefono": "3145670067",
+      "id": "7"
+    },
+    {
+      "nombres": "Brian Alejandro ",
+      "apellidos": "Ortiz Velandia ",
+      "identificacion": "5245451455",
+      "telefono": "3205486925",
+      "id": "8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
